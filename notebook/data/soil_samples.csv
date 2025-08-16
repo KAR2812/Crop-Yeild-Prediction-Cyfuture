@@ -1,0 +1,6 @@
+lat,lon,region,crop,ph,moisture,n_kg_ha,p_kg_ha,k_kg_ha
+17.3850,78.4867,Telangana,Paddy,6.6,0.38,95,38,45
+16.5062,80.6480,Andhra Pradesh,Maize,6.7,0.41,85,35,42
+19.0760,72.8777,Maharashtra,Soybean,6.5,0.36,92,40,39
+23.2599,77.4126,Madhya Pradesh,Wheat,6.9,0.33,88,37,44
+11.0168,76.9558,Tamil Nadu,Sugarcane,6.4,0.42,100,45,48

@@ -1,0 +1,95 @@
+{
+    "generated_at": "2025-08-16T11:34:27.119201Z",
+    "items": [
+      {
+        "lat": 17.385,
+        "lon": 78.4867,
+        "crop": "Paddy",
+        "region": "Telangana",
+        "date": "2025-08-01",
+        "ndvi_mean": 0.55,
+        "weather": {
+          "rainfall_mm": 24.0,
+          "temp_c": 29.0,
+          "humidity": 65.2
+        },
+        "soil": {
+          "ph": 6.6,
+          "moisture": 0.38
+        },
+        "predicted_yield_t_ha": 4.431
+      },
+      {
+        "lat": 16.5062,
+        "lon": 80.648,
+        "crop": "Maize",
+        "region": "Andhra Pradesh",
+        "date": "2025-08-01",
+        "ndvi_mean": 0.528,
+        "weather": {
+          "rainfall_mm": 22.0,
+          "temp_c": 28.5,
+          "humidity": 59.8
+        },
+        "soil": {
+          "ph": 6.7,
+          "moisture": 0.41
+        },
+        "predicted_yield_t_ha": 4.53
+      },
+      {
+        "lat": 19.076,
+        "lon": 72.8777,
+        "crop": "Soybean",
+        "region": "Maharashtra",
+        "date": "2025-08-01",
+        "ndvi_mean": 0.514,
+        "weather": {
+          "rainfall_mm": 26.0,
+          "temp_c": 27.2,
+          "humidity": 65.0
+        },
+        "soil": {
+          "ph": 6.5,
+          "moisture": 0.36
+        },
+        "predicted_yield_t_ha": 4.242
+      },
+      {
+        "lat": 23.2599,
+        "lon": 77.4126,
+        "crop": "Wheat",
+        "region": "Madhya Pradesh",
+        "date": "2025-08-01",
+        "ndvi_mean": 0.555,
+        "weather": {
+          "rainfall_mm": 18.0,
+          "temp_c": 26.5,
+          "humidity": 64.6
+        },
+        "soil": {
+          "ph": 6.9,
+          "moisture": 0.33
+        },
+        "predicted_yield_t_ha": 4.533
+      },
+      {
+        "lat": 11.0168,
+        "lon": 76.9558,
+        "crop": "Sugarcane",
+        "region": "Tamil Nadu",
+        "date": "2025-08-01",
+        "ndvi_mean": 0.511,
+        "weather": {
+          "rainfall_mm": 28.0,
+          "temp_c": 30.1,
+          "humidity": 61.7
+        },
+        "soil": {
+          "ph": 6.4,
+          "moisture": 0.42
+        },
+        "predicted_yield_t_ha": 4.067
+      }
+    ]
+  }
